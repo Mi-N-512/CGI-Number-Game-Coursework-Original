@@ -1,0 +1,12 @@
+bin/
+obj/
+.env
+.env.*
+*.pem
+*.key
+*.aux
+*.log
+*.bbl
+*.blg
+*.toc
+*.synctex.gz
